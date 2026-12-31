@@ -35,4 +35,4 @@ public:
     }
 };
 
-//the idea is check if the string is palindrome or not if it its for every iteration check for 2 states one is concate the next index letter or consider the next letter as a new string.
+//the idea is check if the string is palindrome or not if it its for every iteration check for 2 states one is concat the next index letter or consider the next letter as a new string.
